@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magical Spell Generator</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+    .container {
+      width: 100%;
+      max-width: 700px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid #334155;
+      border-radius: 1rem;
+      box-shadow: 0 20px 60px rgba(15, 23, 42, 0.45);
+      padding: 2rem;
+    }
+    h1 {
+      margin-top: 0;
+      color: #7dd3fc;
+    }
+    #spellArea {
+      min-height: 140px;
+      background: #1e293b;
+      border-radius: 1rem;
+      border: 2px dashed #64748b;
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+      transition: background-color 0.5s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 999px;
+      padding: 0.85rem 1.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-right: 0.75rem;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    button:hover {
+      transform: translateY(-1px);
+    }
+    #generateButton {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+    #resetButton {
+      background: #f472b6;
+      color: #0f172a;
+    }
+    #ingredientsList {
+      margin: 1.5rem 0 0;
+      padding-left: 1.4rem;
+      color: #cbd5e1;
+    }
+    #ingredientsList li {
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to the Magical Spell Generator!</h1>
+    <button id="generateButton">Generate Spell</button>
+    <button id="resetButton">Reset</button>
+    <ul id="ingredientsList">
+      <li>Dragon Scale</li>
+      <li>Phoenix Feather</li>
+      <li>Unicorn Horn</li>
+    </ul>
+    <div id="spellArea">Your spell appears here.</div>
+  </div>
+  <script src="week8_ex01_dom_spell_generator.js"></script>
+</body>
+</html>
