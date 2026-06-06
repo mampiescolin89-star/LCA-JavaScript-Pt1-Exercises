@@ -1,0 +1,17 @@
+[
+  {"id": 1, "name": "Aisha Ndlovu", "role": "Frontend Developer", "skills": ["HTML", "CSS", "JavaScript", "Bootstrap"], "location": "Cape Town, South Africa", "available": true},
+  {"id": 2, "name": "Samuel Mensah", "role": "Backend Developer", "skills": ["Node.js", "Express", "MongoDB"], "location": "Accra, Ghana", "available": false},
+  {"id": 3, "name": "Zinhle Dlamini", "role": "Fullstack Developer", "skills": ["JavaScript", "React", "Node.js"], "location": "Durban, South Africa", "available": true},
+  {"id": 4, "name": "Fatima Musa", "role": "UX/UI Designer", "skills": ["Figma", "HTML", "CSS"], "location": "Lagos, Nigeria", "available": true},
+  {"id": 5, "name": "Kojo Agyeman", "role": "DevOps Engineer", "skills": ["Docker", "AWS", "CI/CD"], "location": "Kumasi, Ghana", "available": false},
+  {"id": 6, "name": "Lena Smit", "role": "Mobile Developer", "skills": ["React Native", "JavaScript", "API Integration"], "location": "Johannesburg, South Africa", "available": true},
+  {"id": 7, "name": "Mpho Khumalo", "role": "Data Engineer", "skills": ["Python", "SQL", "ETL"], "location": "Pretoria, South Africa", "available": false},
+  {"id": 8, "name": "Thabo Molefe", "role": "Software Tester", "skills": ["Automated Testing", "Selenium", "Jest"], "location": "Bloemfontein, South Africa", "available": true},
+  {"id": 9, "name": "Nadia Karim", "role": "Product Manager", "skills": ["Roadmap", "User Research", "Agile"], "location": "Nairobi, Kenya", "available": true},
+  {"id": 10, "name": "Emeka Okafor", "role": "Frontend Developer", "skills": ["Vue.js", "JavaScript", "Bootstrap"], "location": "Abuja, Nigeria", "available": false},
+  {"id": 11, "name": "Sibusiso Nkosi", "role": "Backend Developer", "skills": ["PHP", "Laravel", "MySQL"], "location": "Durban, South Africa", "available": true},
+  {"id": 12, "name": "Amina Diop", "role": "Fullstack Developer", "skills": ["JavaScript", "React", "Firebase"], "location": "Dakar, Senegal", "available": true},
+  {"id": 13, "name": "Daniela Perez", "role": "UX Researcher", "skills": ["Interview", "Wireframing", "Accessibility"], "location": "Cape Town, South Africa", "available": false},
+  {"id": 14, "name": "Kofi Asare", "role": "Systems Analyst", "skills": ["Project Planning", "SQL", "Technical Writing"], "location": "Accra, Ghana", "available": true},
+  {"id": 15, "name": "Zoe Bennett", "role": "Cloud Engineer", "skills": ["Azure", "Kubernetes", "Terraform"], "location": "Lagos, Nigeria", "available": true}
+]
